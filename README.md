@@ -38,10 +38,10 @@ coin does less than any of them outside its field, and is stricter in it.
 ## Install
 
 ```sh
-go get github.com/luminyra/coin@main
+go get github.com/luminyra/coin
 ```
 
-No version has been released yet, so this installs the main branch, whose API may still change. Requires Go 1.27 or later. coin imports only the standard library.
+Requires Go 1.27 or later. coin imports only the standard library.
 
 ## Getting started
 

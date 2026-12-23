@@ -6,6 +6,10 @@ project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-23
+
+Released as `v0.1.0`.
+
 ### Added
 
 - `Amount`, an int64 of minor units with its `Currency`. `Add`, `Sub`, `Neg`, `Mul` and `Cmp` are exact and return `ErrOverflow` or `ErrMismatch` rather than wrap around or mix currencies.
