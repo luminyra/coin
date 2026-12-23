@@ -1,3 +1,5 @@
+<img align="right" src="https://images.luminyra.dev/luminyra/github/coin/logo-v5.webp" alt="A gold coin with a four-pointed star." width="96" height="96">
+
 # coin
 
 [![Go Reference](https://pkg.go.dev/badge/github.com/luminyra/coin.svg)](https://pkg.go.dev/github.com/luminyra/coin)
@@ -11,6 +13,8 @@ coin computes with money exactly, for services that store amounts as an int64 of
 - **The caller rounds.** Tax rates, discounts and exchange rates are exact fractions. Each operation keeps the exact product and rounds once, in the mode you pass; there is no default.
 - **No minor unit is lost.** Splitting, allocating by weights, prorating and tax return parts that always add up to the whole, in a documented order, for negative amounts too.
 - **ISO 4217, dated.** Codes, numeric codes and decimal places come from the list the standard's maintenance agency published on 2026-09-17. Credits, points and other units of your own need no global registry.
+
+<p align="center"><img src="https://images.luminyra.dev/luminyra/github/coin/cover.webp" alt="A star coin stands between two stacks of coins." width="640"></p>
 
 ## Contents
 
@@ -82,6 +86,8 @@ func main() {
 ```
 
 `Amount`, `Currency` and `Rate` are small values: copy them, compare them with `==`, use them as map keys, and share them between goroutines.
+
+<a href="https://images.luminyra.dev/luminyra/github/coin/demo.webp"><img src="https://images.luminyra.dev/luminyra/github/coin/demo.webp" alt="Three items at 19.99 USD cost 59.97 USD. With 8.25% tax the total is 64.92 USD, or 32.46 USD each for two people." width="960"></a>
 
 ## Common tasks
 
